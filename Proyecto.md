@@ -12,13 +12,13 @@ Esta clase nos va a permitir realizar las siguientes acciones dentro del program
 
 Pacientes
 Esta clase nos va a permitir realizar las siguientes acciones dentro del programa
-*Crear un identificador único del paciente
-*Ingresar nombre completo del paciente
+* Crear un identificador único del paciente
+* Ingresar nombre completo del paciente
 
 Citas
 En esta clase nos va a permitir realizar las siguientes acciones dentro del programa
-*Crear una fecha para la cita
-*Crear una hora para la cita
-*Crear un motivo de la cita
-*Asignar un doctor a la cita
-*Asignar un paciente a la cita
+* Crear una fecha para la cita
+* Crear una hora para la cita
+* Crear un motivo de la cita
+* Asignar un doctor a la cita
+* Asignar un paciente a la cita
