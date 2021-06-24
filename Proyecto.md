@@ -25,3 +25,5 @@ En esta clase nos va a permitir realizar las siguientes acciones dentro del prog
 * Crear un motivo de la cita
 * Asignar un doctor a la cita
 * Asignar un paciente a la cita
+
+![Diagrama de clases](https://github.com/Guca91/EvidenciaComputacionJava/issues/3#issue-928768285)
