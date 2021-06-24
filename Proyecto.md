@@ -4,18 +4,18 @@ A continuación se va incluir el diagrama de flujo de la entrega de la evidencia
 
 Las clases que encontraremos en el programa con las siguientes 
 
-Doctores
+* Doctores
 Esta clase nos va a permitir realizar las siguientes acciones dentro del programa
 * Identificador único del doctor
 * Ingresar nombre completo del doctor
 * Ingresar la especialidad del doctor
 
-Pacientes
+* Pacientes
 Esta clase nos va a permitir realizar las siguientes acciones dentro del programa
 * Crear un identificador único del paciente
 * Ingresar nombre completo del paciente
 
-Citas
+* Citas
 En esta clase nos va a permitir realizar las siguientes acciones dentro del programa
 * Crear una fecha para la cita
 * Crear una hora para la cita
